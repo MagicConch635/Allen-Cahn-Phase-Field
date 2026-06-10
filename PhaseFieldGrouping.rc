@@ -1,0 +1,350 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+#include "verrsrc.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(简体，中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "#include ""verrsrc.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)\r\n"
+    "LANGUAGE 4, 2\r\n"
+    "#include ""res\\PhaseFieldGrouping.rc2""\r\n"
+    "#include ""l.CHS\\afxres.rc""\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""l.CHS\\afxribbon.rc""\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\PhaseFieldGrouping.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "File(&F)"
+    BEGIN
+        MENUITEM "Load CSV(&C)...",             ID_FILE_LOADCSV
+        MENUITEM "Load Text(&T)...",            ID_FILE_LOADTEXT
+        MENUITEM "Generate Data(&G)...",        ID_FILE_GENERATE
+        MENUITEM SEPARATOR
+        MENUITEM "Save Results(&S)...",         ID_FILE_SAVERESULT
+        MENUITEM SEPARATOR
+        MENUITEM "Exit(&X)",                    ID_FILE_EXIT
+    END
+    POPUP "View(&V)"
+    BEGIN
+        MENUITEM "Graph(&G)",                   ID_VIEW_GRAPH
+        MENUITEM "Phase Field(&P)",             ID_VIEW_PHASEFIELD
+        MENUITEM "Evolution(&E)",               ID_VIEW_EVOLUTION
+        MENUITEM "Matrix(&M)",                  ID_VIEW_MATRIX
+        MENUITEM "Groups(&R)",                  ID_VIEW_GROUPS
+    END
+    POPUP "Simulation(&S)"
+    BEGIN
+        MENUITEM "Run(&R)\tF5",                 ID_SIMULATION_RUN
+        MENUITEM "Step(&S)\tF10",               ID_SIMULATION_STEP
+        MENUITEM "Reset(&E)",                   ID_SIMULATION_RESET
+    END
+    POPUP "Help(&H)"
+    BEGIN
+        MENUITEM "Documentation(&D)",           ID_HELP_DOCUMENTATION
+        MENUITEM "About(&A)...",                ID_HELP_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "C",            ID_FILE_LOADCSV,        ASCII,  ALT
+    "G",            ID_FILE_GENERATE,       ASCII,  ALT
+    VK_F5,          ID_SIMULATION_RUN,      VIRTKEY 
+    VK_F10,         ID_SIMULATION_STEP,     VIRTKEY 
+    "R",            ID_SIMULATION_RESET,    ASCII,  ALT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PHASEFIELDGROUPING_DIALOG DIALOGEX 0, 0, 1026, 571
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Phase Field Grouping Strategy"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "Data Management",IDC_STATIC_DATA,7,7,286,118
+    PUSHBUTTON      "Load CSV",IDC_BTN_LOAD_CSV,15,22,85,22
+    PUSHBUTTON      "Load Text",IDC_BTN_LOAD_TXT,108,22,85,22
+    PUSHBUTTON      "Generate",IDC_BTN_GENERATE,201,22,85,22
+    LTEXT           "Samples:",IDC_STATIC,15,50,40,10
+    EDITTEXT        IDC_EDIT_SAMPLE_COUNT,62,48,40,14,ES_NUMBER
+    LTEXT           "Features:",IDC_STATIC,110,50,40,10
+    EDITTEXT        IDC_EDIT_FEATURE_COUNT,157,48,40,14,ES_NUMBER
+    LTEXT           "Groups:",IDC_STATIC,205,50,30,10
+    EDITTEXT        IDC_EDIT_GROUP_COUNT,237,48,40,14,ES_NUMBER
+    LTEXT           "Data Info:",IDC_STATIC,15,68,40,10
+    EDITTEXT        IDC_STATIC_DATA_INFO,15,80,271,41,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | WS_VSCROLL
+    GROUPBOX        "Phase Field Parameters",IDC_STATIC_PARAMS,7,124,286,132
+    LTEXT           "Epsilon:",IDC_STATIC,15,139,55,10
+    EDITTEXT        IDC_EDIT_EPSILON,95,137,50,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SLIDER_EPSILON,"msctls_trackbar32",TBS_AUTOTICKS | WS_TABSTOP,150,137,130,15
+    LTEXT           "dt:",IDC_STATIC,15,157,55,10
+    EDITTEXT        IDC_EDIT_DT,95,155,50,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SLIDER_DT,"msctls_trackbar32",TBS_AUTOTICKS | WS_TABSTOP,150,155,130,15
+    LTEXT           "Lambda:",IDC_STATIC,15,175,55,10
+    EDITTEXT        IDC_EDIT_LAMBDA,95,173,50,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_SLIDER_LAMBDA,"msctls_trackbar32",TBS_AUTOTICKS | WS_TABSTOP,150,173,130,15
+    LTEXT           "Max Iter:",IDC_STATIC,15,193,50,10
+    EDITTEXT        IDC_EDIT_MAX_ITER,95,191,50,14,ES_NUMBER
+    LTEXT           "Tolerance:",IDC_STATIC,155,193,45,10
+    EDITTEXT        IDC_EDIT_TOLERANCE,205,191,75,14,ES_AUTOHSCROLL
+    CONTROL         "Semi-implicit (stable)",IDC_CHECK_SEMI_IMPLICIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,209,130,12
+    PUSHBUTTON      "Apply",IDC_BTN_APPLY_PARAMS,15,227,80,22
+    GROUPBOX        "Simulation Control",IDC_STATIC,7,255,286,85
+    DEFPUSHBUTTON   "Run (F5)",IDC_BTN_RUN,15,270,80,28
+    PUSHBUTTON      "Step (F10)",IDC_BTN_STEP,102,270,80,28
+    PUSHBUTTON      "Reset",IDC_BTN_RESET,189,270,80,28
+    PUSHBUTTON      "Layout",IDC_BTN_LAYOUT,15,303,80,22
+    CONTROL         "",IDC_PROGRESS_SIMULATION,"msctls_progress32",PBS_SMOOTH | WS_BORDER,102,306,167,14
+    GROUPBOX        "Status",IDC_STATIC,7,340,286,63
+    LTEXT           "Ready",IDC_STATIC_STATUS,15,355,270,12
+    LTEXT           "Energy: --",IDC_STATIC_ENERGY,15,371,270,12
+    LTEXT           "Iter: 0 / 1000",IDC_STATIC_ITERATION,15,387,270,12
+    GROUPBOX        "Evolution Control",IDC_STATIC,7,403,286,70
+    LTEXT           "Step:",IDC_STATIC,15,418,30,10
+    CONTROL         "",IDC_SLIDER_EVOLUTION,"msctls_trackbar32",TBS_AUTOTICKS | WS_TABSTOP,50,416,232,15
+    LTEXT           "Step: 0 / 0",IDC_STATIC_EVOLUTION_STEP,15,434,100,10
+    PUSHBUTTON      "Play",IDC_BTN_PLAY_ANIMATION,15,449,80,20
+    PUSHBUTTON      "Stop",IDC_BTN_STOP_ANIMATION,102,449,80,20
+    GROUPBOX        "Result Info",IDC_STATIC,7,607,286,103
+    CONTROL         "",IDC_EDIT_RESULT_INFO,"Static",SS_BLACKRECT | SS_REALSIZEIMAGE | SS_REALSIZECONTROL | WS_BORDER | WS_VSCROLL | WS_GROUP,15,622,271,80
+    LTEXT           "",IDC_GRAPH_VIEW,293,7,800,706,SS_NOTIFY | SS_SUNKEN | NOT WS_GROUP
+END
+
+IDD_GENERATE_DATA_DIALOG DIALOGEX 0, 0, 260, 140
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Generate Synthetic Data"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Samples:",IDC_STATIC,15,15,50,10
+    EDITTEXT        IDC_EDIT_SAMPLE_COUNT,70,13,60,14,ES_NUMBER
+    LTEXT           "(10-500)",IDC_STATIC,135,15,45,10
+    LTEXT           "Features:",IDC_STATIC,15,35,50,10
+    EDITTEXT        IDC_EDIT_FEATURE_COUNT,70,33,60,14,ES_NUMBER
+    LTEXT           "(2-50)",IDC_STATIC,135,35,40,10
+    LTEXT           "Groups:",IDC_STATIC,15,55,50,10
+    EDITTEXT        IDC_EDIT_GROUP_COUNT,70,53,60,14,ES_NUMBER
+    LTEXT           "(2-6)",IDC_STATIC,135,55,35,10
+    LTEXT           "Generate Gaussian distributed groups for testing.",IDC_STATIC,15,80,230,20
+    DEFPUSHBUTTON   "Generate",IDOK,70,110,55,18
+    PUSHBUTTON      "Cancel",IDCANCEL,140,110,55,18
+END
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 300, 140
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,15,15,20,20
+    LTEXT           "Phase Field Grouping Strategy",IDC_STATIC,45,15,200,10
+    LTEXT           "Version 1.0",IDC_STATIC,45,28,100,10
+    LTEXT           "Author: Liu Xianwu (2024011124)",IDC_STATIC,45,41,200,10
+    LTEXT           "Graph-based Allen-Cahn phase field model for experimental data grouping.",IDC_STATIC,15,65,270,30
+    DEFPUSHBUTTON   "OK",IDOK,195,115,55,18
+END
+
+IDD_DOCUMENTATION_DIALOG DIALOGEX 0, 0, 520, 380
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Documentation"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_DOC_TEXT,7,7,506,340,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | ES_READONLY | WS_VSCROLL | WS_HSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,220,355,55,18
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "Liu Xianwu"
+            VALUE "FileDescription", "PhaseFieldGrouping"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "PhaseFieldGrouping.exe"
+            VALUE "LegalCopyright", "Copyright (C) 2026"
+            VALUE "OriginalFilename", "PhaseFieldGrouping.exe"
+            VALUE "ProductName", "PhaseFieldGrouping"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_PHASEFIELDGROUPING_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        TOPMARGIN, 7
+    END
+
+    IDD_GENERATE_DATA_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 253
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 133
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 293
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 133
+    END
+
+    IDD_DOCUMENTATION_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 513
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 373
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_PHASEFIELDGROUPING_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+#endif    // 中文(简体，中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE 4, 2
+#include "res\PhaseFieldGrouping.rc2"
+#include "l.CHS\afxres.rc"
+#if !defined(_AFXDLL)
+#include "l.CHS\afxribbon.rc"
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
